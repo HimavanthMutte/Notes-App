@@ -1,7 +1,7 @@
 name: Notes App Workflow
 on:
   push:
-  workflow_dispacth:
+  workflow_dispatch:
 jobs:
   testing-frontend-unit:
     runs-on: ubuntu-latest
