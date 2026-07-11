@@ -1,0 +1,122 @@
+.home-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.note-creator {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 3rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.note-creator h2 {
+  color: #fff;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.note-creator form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.note-creator input, .note-creator textarea {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: rgba(0,0,0,0.2);
+  color: #fff;
+  font-family: inherit;
+  font-size: 1rem;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.note-creator input:focus, .note-creator textarea:focus {
+  outline: none;
+  border-color: #00C9FF;
+}
+
+.note-creator button {
+  align-self: flex-start;
+  background: linear-gradient(90deg, #00C9FF 0%, #92FE9D 100%);
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  color: #1a1a2e;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.note-creator button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0,201,255,0.4);
+}
+
+.notes-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.note-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(5px);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.note-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+.note-card h3 {
+  margin-top: 0;
+  color: #00C9FF;
+  word-break: break-word;
+}
+
+.note-card p {
+  color: #ddd;
+  line-height: 1.5;
+  flex-grow: 1;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.delete-btn {
+  margin-top: 1rem;
+  background: rgba(255, 65, 108, 0.2);
+  color: #ff416c;
+  border: 1px solid #ff416c;
+  padding: 0.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  align-self: flex-end;
+}
+
+.delete-btn:hover {
+  background: #ff416c;
+  color: white;
+}
+
+.no-notes {
+  color: #aaa;
+  text-align: center;
+  grid-column: 1 / -1;
+  font-size: 1.2rem;
+}
